@@ -1,12 +1,13 @@
 ### Code conventions:
 - Class namen zijn PascalCase.
 - “public” variabels geven we aan in PascalCase en worden aangestuurd door een C# property (get/set)
-- “private” variabels beginnen met een _ en zijn camelCase.
+- “private” variabels zijn camelCase.
 - Variabels zijn altijd private tenzij een andere class de variabel moet kunnen gebruiken, in dat geval moeten er properties voor de variabel gemaakt worden.
 - Functie parameters/argumenten/variabels worden aangegeven met camelCase.
 - Functie namen zijn PascalCase.
 - Een functie is alleen “public” als een andere class de functie moet kunnen gebruiken.
 - Vermijd “ambiguous” class namen zoals  “Data”, “Impl”, “I” (word wel is gebruikt om een interface aan te geven). Streef naar namen die concreet kunnen aangeven waar de class voor functioneert.
+- Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
 
 ### User story conventions:
 - Iedere user story word aangegeven als “As a player, …”, “As a developer, …”
